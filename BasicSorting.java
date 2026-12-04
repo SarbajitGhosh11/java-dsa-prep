@@ -55,6 +55,9 @@ public class BasicSorting {
             }
 
         //countingSort
+
+        //again very tough, needs to be revised
+        //couldn't hand code myself
         public static void countingSort(int arr[]) {
             int largest = Integer.MIN_VALUE;
             for(int i= 0; i<arr.length ; i++) {
